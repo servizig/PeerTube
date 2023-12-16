@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core'
 import { AuthUser, ScreenService, AuthService } from '@app/core'
-import { UserRole } from '@shared/models/users'
+import { UserRole } from '@peertube/peertube-models'
 import { TopMenuDropdownParam } from '../shared/shared-main/misc/top-menu-dropdown.component'
 
 @Component({
