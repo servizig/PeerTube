@@ -35,6 +35,7 @@ $margin-top: 2rem;
   .action-block {
     grid-column: 3;
     grid-row: 1/3;
+    align-self: end;
   }
 
   my-feed {

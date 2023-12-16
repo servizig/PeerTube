@@ -707,8 +707,8 @@ export class VideoWatchComponent implements OnInit, OnDestroy {
       if (byUrl) return timeToInt(urlOptions.startTime)
 
       let startTime = 0
-      if (byHistory) startTime = video.userHistory.currentTime
-      if (byLocalStorage) startTime = byLocalStorage.duration
+      // if (byHistory) startTime = video.userHistory.currentTime
+      // if (byLocalStorage) startTime = byLocalStorage.duration
 
       // If we are at the end of the video, reset the timer
       if (video.duration - startTime <= 1) startTime = 0

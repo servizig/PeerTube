@@ -10,9 +10,11 @@
   <ng-container *ngIf="!externalAuthError && !isAuthenticatedWithExternalAuth">
 
     <div class="alert pt-alert-primary" role="alert">
+      <!--
       <h5 class="alert-heading" i18n>
         Logging into an account lets you publish content
       </h5>
+      -->
 
       <p *ngIf="signupAllowed" i18n>
         This instance allows registration. However, be careful to check the <a class="link-orange terms-anchor d-inline" (click)="onTermsClick($event, instanceInformation)" href='#'>Terms</a><a class="terms-link" target="_blank" routerLink="/about/instance" fragment="terms">Terms</a> before creating an account.

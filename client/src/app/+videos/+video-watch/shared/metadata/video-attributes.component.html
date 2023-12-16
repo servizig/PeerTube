@@ -1,7 +1,9 @@
+<!--
 <div class="attribute attribute-privacy">
   <span i18n class="attribute-label">Privacy</span>
   <span class="attribute-value">{{ video.privacy.label }}</span>
 </div>
+-->
 
 <div *ngIf="video.isLocal === false" class="attribute attribute-origin">
   <span i18n class="attribute-label">Origin</span>
@@ -23,11 +25,7 @@
   <span class="attribute-value">{{ video.inputFileUpdatedAt | date: 'short' }}</span>
 </div>
 
-<div *ngIf="!!video.originallyPublishedAt" class="attribute attribute-originally-published-at">
-  <span i18n class="attribute-label">Originally published</span>
-  <span class="attribute-value">{{ video.originallyPublishedAt | date: 'shortDate' }}</span>
-</div>
-
+<!--
 <div class="attribute attribute-category">
   <span i18n class="attribute-label">Category</span>
   <span *ngIf="!video.category.id" class="attribute-value">{{ video.category.label }}</span>
@@ -54,6 +52,7 @@
     [routerLink]="[ '/search' ]" [queryParams]="{ languageOneOf: [ video.language.id ] }"
   >{{ video.language.label }}</a>
 </div>
+-->
 
 <div class="attribute attribute-tags">
   <span i18n class="attribute-label">Tags</span>
@@ -63,14 +62,26 @@
   >{{ tag }}</a>
 </div>
 
+<!--
 <div class="attribute attribute-duration" *ngIf="!video.isLive">
   <span i18n class="attribute-label">Duration</span>
   <span class="attribute-value">{{ video.duration | myDurationFormatter }}</span>
 </div>
+-->
 
 <div class="attribute attribute-plugin" *ngFor="let metadata of pluginMetadata">
   <span class="attribute-label">{{ metadata.label }}</span>
 
   <span *ngIf="metadata.value" class="attribute-value">{{ metadata.value }}</span>
   <span *ngIf="metadata.safeHTML" class="attribute-value" [innerHTML]="metadata.safeHTML"></span>
+</div>
+
+<div *ngIf="!!video.originallyPublishedAt" class="attribute attribute-originally-published-at">
+  <span i18n class="attribute-label">Originally published</span>
+  <span class="attribute-value">{{ video.originallyPublishedAt | date: 'shortDate' }}</span>
+</div>
+
+<div class="attribute attribute-eula">
+  <span class="attribute-label">Условия использования</span>
+  <span class="attribute-value">Копирование и распространение в коммерческих целях не допускается</span>
 </div>

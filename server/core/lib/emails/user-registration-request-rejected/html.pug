@@ -1,9 +1,9 @@
 extends ../common/greetings
 
 block title
-  | Registration request of your account #{username} has rejected
+  | Запрос на регистрацию вашего аккаунта #{username} был отклонён
 
 block content
-  p Your registration request has been rejected.
-  p Moderators sent you the following message:
+  p Ваш запрос на регистрацию был отклонен.
+  p Модератор отправил вам следующее сообщение:
   blockquote(style='white-space: pre-wrap') #{moderationResponse}

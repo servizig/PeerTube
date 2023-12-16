@@ -26,7 +26,7 @@ export class RecommendedVideosComponent implements OnInit, OnChanges, OnDestroy 
     date: true,
     views: true,
     by: true,
-    avatar: true
+    avatar: false
   }
 
   user: User

@@ -1,10 +1,10 @@
 extends ../common/greetings
 
 block title
-  | Congratulation #{username}, your registration request has been accepted!
+  | Поздравляем #{username}, ваш запрос на регистрацию принят!
 
 block content
-  p Your registration request has been accepted.
-  p Moderators sent you the following message:
+  p Ваш запрос на регистрацию принят.
+  p Модератор отправил вам следующее сообщение:
   blockquote(style='white-space: pre-wrap') #{moderationResponse}
-  p Your account has been created and you can login on #[a(href=loginLink) #{loginLink}]
+  p Ваш аккаунт создан и вы можете войти по ссылке #[a(href=loginLink) #{loginLink}]

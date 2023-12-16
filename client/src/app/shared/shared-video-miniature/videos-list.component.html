@@ -4,13 +4,19 @@
       {{ title }}
     </h1>
 
+    <!--
     <div [ngClass]="{ 'no-title': !displayTitle, invisible: !syndicationItems || syndicationItems.length === 0 }" class="title-subscription">
       <ng-container i18n>Subscribe to RSS feed "{{ title }}"</ng-container>
 
       <my-feed [syndicationItems]="syndicationItems"></my-feed>
     </div>
+    -->
 
     <div *ngIf="headerActions.length !== 0" class="action-block mt-3">
+      <div [ngClass]="{ 'no-title': !displayTitle, invisible: !syndicationItems || syndicationItems.length === 0 }" class="title-subscription">
+        <my-feed [syndicationItems]="syndicationItems"></my-feed>
+      </div>
+
       <ng-container *ngFor="let action of headerActions">
         <a *ngIf="action.routerLink" class="ms-2" [routerLink]="action.routerLink" routerLinkActive="active">
           <ng-container *ngTemplateOutlet="actionContent; context:{ $implicit: action }"></ng-container>
@@ -32,11 +38,13 @@
     </div>
   </div>
 
+  <!--
   <my-video-filters-header
     *ngIf="displayFilters" [displayModerationBlock]="displayModerationBlock" [hideScope]="hideScopeFilter"
     [filters]="filters"
     (filtersChanged)="onFiltersChanged(true)"
   ></my-video-filters-header>
+  -->
 
   <div class="no-results" i18n *ngIf="hasDoneFirstQuery && videos.length === 0">No results.</div>
   <div

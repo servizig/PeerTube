@@ -1,9 +1,9 @@
 extends ../common/greetings
 
 block title
-  | A new user wants to register
+  | Новый пользователь хочет зарегистрироваться
 
 block content
-  p User #{registration.username} wants to register on your PeerTube instance with the following reason:
+  p Пользователь #{registration.username} хочет зарегистрироваться на вашем экземпляре PeerTube по следующей причине:
   blockquote(style='white-space: pre-wrap') #{registration.registrationReason}
-  p You can accept or reject the registration request in the #[a(href=`${WEBSERVER.URL}/admin/moderation/registrations/list`) administration].
+  p Вы можете принять или отклонить запрос на регистрацию в #[a(href=`${WEBSERVER.URL}/admin/moderation/registrations/list`) администрировании].

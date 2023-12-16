@@ -204,7 +204,7 @@ body(width="100%" style="margin: 0; padding: 0 !important; mso-line-height-rule:
                             if title
                               | #{title}
                             else
-                              | Something requires your attention
+                              | Пожалуйста, обратите внимание
                   p(style='margin: 0;')
                     block body
               if action
@@ -229,12 +229,12 @@ body(width="100%" style="margin: 0; padding: 0 !important; mso-line-height-rule:
           tr
             td(style='padding: 20px; padding-bottom: 0px; font-family: sans-serif; font-size: 12px; line-height: 15px; text-align: center; color: #888888;')
               webversion
-                a.nocolor(href=`${WEBSERVER.URL}/my-account/notifications` style='color: #cccccc; font-weight: bold;') View in your notifications
+                a.nocolor(href=`${WEBSERVER.URL}/my-account/notifications` style='color: #cccccc; font-weight: bold;') Просмотреть в уведомлениях
               br
           tr
             td(style='padding: 20px; padding-top: 10px; font-family: sans-serif; font-size: 12px; line-height: 15px; text-align: center; color: #888888;')
               unsubscribe
-                a.nocolor(href=`${WEBSERVER.URL}/my-account/settings#notifications` style='color: #888888;') Manage your notification preferences in your profile
+                a.nocolor(href=`${WEBSERVER.URL}/my-account/settings#notifications` style='color: #888888;') Управление настройками уведомлений в вашем профиле
               br
       //- Email Footer : END
       //if mso
