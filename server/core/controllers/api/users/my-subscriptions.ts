@@ -1,4 +1,4 @@
-import { UserNotificationSettingModel } from '../../../models/user/user-notification-setting'
+import { UserNotificationSettingModel } from '../../../models/user/user-notification-setting.js'
 import 'multer'
 import express from 'express'
 import { HttpStatusCode } from '@peertube/peertube-models'
